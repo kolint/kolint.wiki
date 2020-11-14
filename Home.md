@@ -21,9 +21,9 @@ export default class ViewModel {
 
 ## Importing View Models
 
-<div>For Knockout Lint to know what view model(s) to use, you need to import them by using this syntax. The exported view model should always be the type of the actual view model. If you need to export the type as well as the value, you can use the syntax `typeof viewModel` until <a href="https://github.com/knockout-lint/knockout-lint/issues/55">#55</a> is fixed.</div>
+<div>For Knockout Lint to know what view model(s) to use, you need to import them by using this syntax.</div>
 
-<div align="center"><i><sub>Block import statements are not implemented yet. The syntax will change in the v1.0 release.</sub></i></div>
+<div align="center"><i><sub>The syntax will change in the v1.0 release.</sub></i></div>
 
 <table width="100%" align="center">
   <tr>
@@ -48,7 +48,7 @@ export default class ViewModel {
   </tr>
 </table>
 
-<div align="center"><i><sub>Typeof import statement <b>concept</b> (<a href="https://github.com/knockout-lint/knockout-lint/issues/55">#55</a>). The syntax will change in the v1.0 release.</sub></i></div>
+<div align="center"><i><sub>Typeof import statement. The syntax will change in the v1.0 release.</sub></i></div>
 
 <table width="100%" align="center">
   <tr>
@@ -112,7 +112,7 @@ export default class BindingHandler extends ko.BindingHandler<unknown> {
 
 ## Importing Binding Handlers
 
-<div>For Knockout Lint to know what binding handlers to use, you need to import them by using this syntax. The name after 'as' will be the binding handler name. If none, the imported name will be used. The exported binding handler should always be the type of the actual binding handler. If you need to export the type as well as the value, you can use the syntax `typeof bindingHandler` until <a href="https://github.com/knockout-lint/knockout-lint/issues/55">#55</a> is fixed.</div>
+<div>For Knockout Lint to know what binding handlers to use, you need to import them by using this syntax. The name after 'as' will be the binding handler name. If none, the imported name will be used.</div>
 
 <div align="center"><i><sub>The syntax will change in the v1.0 release.</sub></i></div>
 
@@ -144,7 +144,7 @@ export default class BindingHandler extends ko.BindingHandler<unknown> {
   </tr>
 </table>
 
-<div align="center"><i><sub>Typeof import statement <b>concept</b> (<a href="https://github.com/knockout-lint/knockout-lint/issues/55">#55</a>). The syntax will change in the v1.0 release.</sub></i></div>
+<div align="center"><i><sub>Typeof import statement. The syntax will change in the v1.0 release.</sub></i></div>
 
 <table width="100%" align="center">
   <tr>
