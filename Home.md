@@ -1,10 +1,10 @@
 ## Table of Contents
 
-- [Defining View Models](defining-view-models)
-- [Importing View Models](importing-view-models)
-- [Defining Binding Handlers](defining-binding-handlers)
-  - [Controls Descendant Bindings](controls-descendant-bindings)
-- [Importing Binding Handlers](importing-binding-handlers)
+- [Defining View Models](#defining-view-models)
+- [Importing View Models](#importing-view-models)
+- [Defining Binding Handlers](#defining-binding-handlers)
+  - [Controls Descendant Bindings](#controls-descendant-bindings)
+- [Importing Binding Handlers](#importing-binding-handlers)
 
 ## Defining View Models
 
