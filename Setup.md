@@ -45,3 +45,26 @@ kolint --help
 ## Config
 
 Create a new file called `.kolint.js` (preferably), `.kolint.json` or `.kolint.yml`. The file will be automatically used by `kolint`. Use can specify a custom filename with the argument flag `--config`, or the shorthand `-c` or disable automatic config import by using `--no-config`.
+
+```javascript
+modules.export = {
+  // Compiled ts code, usually set to false.
+  out: './build/debug',
+
+  // The output file extension, can be used to identify kolint code.
+  outExt: '.kolint.ts',
+
+  // Enables or disabled the generation of source maps.
+  sourceMap: true,
+
+  // Whether to NOT search for configs in parent directories.
+  root: true,
+
+  // Map with severity levels for different diagnostics.
+  severity: {
+    'TS1234': 'off',
+    'KO1234': 'warning',
+    'error-name': 'error'
+  },
+}
+```
