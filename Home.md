@@ -1,1 +1,0 @@
-Documentation has been moved to [https://docs.kolint.org](https://docs.kolint.org).
