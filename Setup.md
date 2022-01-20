@@ -1,10 +1,14 @@
 ## Installation
 
-```bash
-npm i -D knockout-lint
+The package is hosted on [NPM](https://npmjs.com) with the name 'knockout-lint'. Not to be confused with the _unrelated_ 'kolint' package. The dependency should be saved as a dev-dependency, unless used in runtime code.
+
+```
+npm install --save-dev knockout-lint
 ```
 
 ## API
+
+The API can be used with the [Node.js](https://nodejs.org) runtime. The below example showcases the different stages of compiling.
 
 ```typescript
 import * as kolint from 'knockout-lint';
@@ -12,22 +16,19 @@ import * as kolint from 'knockout-lint';
 // Creates a new program, can be used with multiple files.
 const program = kolint.createProgram();
 
-// Parsing a document
+// Parses the provided document
 const document = program.parse(/* document text */);
 
-// Compiling the document with built-in TypeScript compiler
+// Compiles the document with built-in ts compiler
 const tsOut = program.compile(/* document path */, document);
 
-// Getting diagnostics from program and built-in TypeScript compiler
+// Obtains the diagnostics from program and built-in ts compiler
 const diagnostics = program.diagnostics.concat(tsOut.getDiagnostics());
 ```
 
 ## CLI
 
-KOLint's package name `knockout-lint` is not to be confused with the cli name `kolint`.
-
-## Usage
-`kolint` is used with one or more arguments as glob patterns to the view files.
+**NOTE!** The CLI may be used with the alias 'kolint' not to be confused with the unrelated 'kolint' package on npm. See [installation](#installation).
 
 ```sh
 kolint views/**/*.html
@@ -43,6 +44,4 @@ kolint --help
 
 ## Config
 
-Create a new file called `.kolint.js` (preferably), `.kolint.json` or `.kolint.yml`. The file will be automatically used by `kolint` if the config flag is not used.
-
-Use can specify a custom filename with the argument flag `--config`, or the shorthand `-c` or disable automatic config import by using `--no-config`.
+Create a new file called `.kolint.js` (preferably), `.kolint.json` or `.kolint.yml`. The file will be automatically used by `kolint`. Use can specify a custom filename with the argument flag `--config`, or the shorthand `-c` or disable automatic config import by using `--no-config`.

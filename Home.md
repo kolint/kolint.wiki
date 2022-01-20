@@ -3,11 +3,11 @@
 KOLint is a type checker and lint tool for [Knockout.JS](https://knockoutjs.com) views. [TypeScript](https://typescriptlang.org) is used for type checking the Knockout view bindings when the viewmodel is defined in Typescript. The tool also checks for common mistakes in Knockout views.
 
 **NOTE!**
-KOLint is named [knockout-lint](https://) on npm. Not to be confused with the unrealted kolint package on npm.
+KOLint is named [knockout-lint](https://) on npm. Not to be confused with the unrealted kolint package on npm. The CLI may be used with the alias kolint.
 
 ## Example usage
 
-This simple example showcases three TypeScript errors.
+This simple example showcases three TypeScript errors. You can run kolint without any configuration with `npx knockout-lint`.
 
 ```typescript
 export default class {
