@@ -25,7 +25,7 @@ export default class {
 <p data-bind="visible: isVisible, text: myTest, style: { width: myWidth }"></p>
 ```
 ```
-$ kolint ./view.html
+$ npx knockout-lint ./view.html
 
 ./view.html(3:23) error TS2345 Argument of type 'number' is not assignable to parameter of type 'MaybeReadonlyObservable<boolean>'.
 ./view.html(3:40) error TS2552 Cannot find name 'myText'. Did you mean 'myTest'?
