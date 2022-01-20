@@ -65,9 +65,8 @@ export default new ViewModel()
 
 The `ko-import` directive uses the same syntax as ES6, but with a different prefix. The importing of the viewmodel is separate from the declaration of the viewmodel. The `ko-viewmodel` directive is used to set the current viewmodel. It can also be a globally defined type/interface/class.
 
-{% hint style='tip' %}
+**TIP!**
 The `ko-viewmodel` directive can be used multiple times in the same view to re-define the viewmodel.
-{% endhint %}
 
 ```html
 Class default import
