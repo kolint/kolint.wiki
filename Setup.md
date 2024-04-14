@@ -47,7 +47,7 @@ kolint --help
 Create a new file called `.kolint.js` (preferably), `.kolint.json` or `.kolint.yml`. The file will be automatically used by `kolint`. Use can specify a custom filename with the argument flag `--config`, or the shorthand `-c` or disable automatic config import by using `--no-config`.
 
 ```javascript
-modules.export = {
+module.exports = {
   // Compiled ts code, usually set to false.
   out: './build/debug',
 
